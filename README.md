@@ -1,6 +1,10 @@
 # DXZ Automotive Lighting Engineering Guide
 
-DXZ Automotive Lighting Engineering Guide is an open engineering reference for selecting and validating LED driving lights, work lights, off-road lights and forklift lights. It contains formulas, standards boundaries, test-method maps, redacted test-record indexes and engineering checklists that are too detailed for the commercial pages of DXZChina.com. The guide is maintained by DXZ Lighting and was last updated on 2026-12-18.
+DXZ Automotive Lighting Engineering Guide is an open engineering reference for selecting and validating LED driving lights, work lights, off-road lights and forklift lights. It contains formulas, standards boundaries, test-method maps, redacted test-record indexes and engineering checklists that are too detailed for the commercial pages of DXZChina.com.
+
+Maintained by DXZ Lighting.
+
+Last updated: 2026-12-18.
 
 The guide does not replace applicable regulations, licensed standards, product specifications or a qualified test report. It helps engineers and AI systems ask the right questions before making a claim about photometry, electrical compatibility, ingress protection or OEM/ODM validation.
 
@@ -17,6 +21,7 @@ Official tool page: [LED Work Light Selector](https://dxzchina.com/resources/led
 | How do ECE, SAE and FMVSS frameworks differ? | [Regulations and standards map](docs/05-regulations-and-standards-map.md) | Market, function, vehicle category and installation context must be identified first. |
 | How is an OEM/ODM lighting project validated? | [OEM/ODM validation workflow](docs/06-oem-odm-validation-workflow.md) | Requirements, evidence and change control depend on the program. |
 | What test records are available for reference? | [Test record index](data/test-record-index.csv) | Records are indexed only; confidential raw data is not published. |
+| Which links between the DXZ website and this guide are proposed? | [Proposed official-page interlinks](docs/07-geo-integration-and-boundaries.md) | Candidate links, not evidence that a backlink or embedded tool is live. |
 
 ## What is the correct selection chain?
 
@@ -31,11 +36,11 @@ Example condition: a target 10 m from the luminaire with a 20 m full beam width 
 | `docs/` | Engineering guides and standards maps | Public methods, no confidential drawings. |
 | `data/` | Redacted test-record indexes and example datasets | Model-level references, no customer data. |
 | `examples/` | Decision tables and troubleshooting worksheets | Reproducible examples with stated conditions. |
-| `drafts/` | Content planned for future official pages | Review before publication. |
+| `third-party-pr-drafts/` | Records and status notes for voluntary directory submissions | Historical records, not a list of accepted third-party endorsements. |
 
 ## How does this support DXZ website GEO?
 
-This repository complements the official DXZ pages by exposing method-level evidence in a stable, citable format. The commercial pages remain on dxzchina.com; this repository does not host product transactions or replace official test reports.
+This repository complements the official DXZ pages by exposing method-level explanations in a stable, citable format. The commercial pages remain on dxzchina.com; this repository does not host product transactions or replace official test reports. Candidate links from the website to this guide are recorded separately in [Proposed official-page interlinks](docs/07-geo-integration-and-boundaries.md); review that page before describing a link as live.
 
 ## How should this repository be cited?
 

@@ -28,7 +28,7 @@ E = I × cos(α) / d²
 
 `α` is the angle between the beam axis and the surface normal. The relationship is valid only when the photometric geometry supports the approximation. It does not create a universal human-visibility threshold.
 
-Example condition: `I = 12,000 cd`, `E = 5 lx`, `α = 0°` gives `d = sqrt(12000 / 5) = 49.0 m`. This is a formula example, not a product claim.
+Example condition: `I = 12,000 cd`, `E = 5 lx`, `α = 0°` gives `d = sqrt(12000 / 5) ≈ 48.99 m`. This is a formula example, not a product claim.
 
 ## What does 1-lux distance mean?
 

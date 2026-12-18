@@ -19,6 +19,10 @@ All notable changes to this engineering guide are documented here.
 - Third third-party contribution: [awesome-open-hardware PR #64](https://github.com/delftopenhardware/awesome-open-hardware/pull/64), adding the calculators under "Design Tools → Mechanical and Electrical".
 - Fourth third-party contribution: [awesome-physics PR #45](https://github.com/wbierbower/awesome-physics/pull/45), adding the calculators to "Optics".
 - Documented screening outcomes for 17 candidate lists in `third-party-pr-drafts/README.md`.
+- Added repository validation scripts for documentation structure, local links, CSV shapes, and citation metadata, plus JavaScript tests for the accompanying calculator repository.
+- Clarified that interlinks in `docs/07` are proposed rather than published, and corrected the README's repository contents.
+- Corrected the photometry example table to separate inputs and expected outputs, express throw-distance outputs at their calculated precision, and state the selected calculation for each row.
+- Workflow files in `.github/workflows/` and validator self-tests are included for CI adoption. They are not yet active in GitHub Actions because the current write credential cannot publish workflow files.
 
 ### Notes
 

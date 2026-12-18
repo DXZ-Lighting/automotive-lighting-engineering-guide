@@ -5,7 +5,7 @@ This directory contains redacted indexes and formula examples. It does not conta
 ## Files
 
 - `test-record-index.csv`: model-level index of internal laboratory record families.
-- `photometry-example-data.csv`: reproducible formula examples with stated conditions.
+- `photometry-example-data.csv`: reproducible throw-distance, beam-angle, and beam-width formula examples with stated conditions. `calculation` identifies the formula; input and expected-output columns are separate.
 - `oem-odm-evidence-matrix.csv`: evidence classes used in validation planning.
 
 ## Public rule
