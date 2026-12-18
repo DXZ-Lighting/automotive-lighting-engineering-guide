@@ -16,7 +16,8 @@ All notable changes to this engineering guide are documented here.
 - Interlinks to the official DXZ Research Library and LED Work Light Selector.
 - Third-party contribution opened after approval: [awesome_photonics PR #43](https://github.com/joamatab/awesome_photonics/pull/43), adding the calculators and this engineering guide under "other links".
 - Second third-party contribution: [awesome-electronic-engineering PR #26](https://github.com/SergioGasquez/awesome-electronic-engineering/pull/26), adding the calculators under "Others".
-- Documented screening outcomes for seven additional candidate lists in `third-party-pr-drafts/README.md`.
+- Third third-party contribution: [awesome-open-hardware PR #64](https://github.com/delftopenhardware/awesome-open-hardware/pull/64), adding the calculators under "Design Tools → Mechanical and Electrical".
+- Documented screening outcomes for twelve additional candidate lists in `third-party-pr-drafts/README.md`.
 
 ### Notes
 
