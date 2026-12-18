@@ -22,7 +22,8 @@ All notable changes to this engineering guide are documented here.
 - Added repository validation scripts for documentation structure, local links, CSV shapes, and citation metadata, plus JavaScript tests for the accompanying calculator repository.
 - Clarified that interlinks in `docs/07` are proposed rather than published, and corrected the README's repository contents.
 - Corrected the photometry example table to separate inputs and expected outputs, express throw-distance outputs at their calculated precision, and state the selected calculation for each row.
-- Workflow files in `.github/workflows/` and validator self-tests are included for CI adoption. They are not yet active in GitHub Actions because the current write credential cannot publish workflow files.
+- GitHub Actions is not yet active. The local working copy contains proposed workflow definitions, but they have not been committed: the current write credential cannot publish workflow files.
+- The validator script and its self-tests described above are committed in this repository and were run locally with the results recorded in the DXZ GEO baseline report.
 
 ### Notes
 
