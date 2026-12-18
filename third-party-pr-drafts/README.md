@@ -1,6 +1,6 @@
 # Third-party list contribution drafts
 
-This directory records candidate third-party lists and the status of compliant link contributions. PR #43 in awesome_photonics was submitted after user approval; PR #26 in awesome-electronic-engineering and PR #64 in awesome-open-hardware followed the user's "继续" instructions. All three are open for maintainer review.
+This directory records candidate third-party lists and the status of compliant link contributions. PR #43 in awesome_photonics was submitted after user approval; PR #26 in awesome-electronic-engineering, PR #64 in awesome-open-hardware and PR #45 in awesome-physics followed the user's "继续" instructions. All four are open for maintainer review.
 
 Updated: 2026-12-18.
 
@@ -21,7 +21,9 @@ Updated: 2026-12-18.
 | [engyasin/awesome-mechatronics](https://github.com/engyasin/awesome-mechatronics) | Pushed 2026-08-08; 243 stars | `CONTRIBUTING.md`: must serve integrated mechanism, actuation, sensing, computation and control; type and cost markers required | Not submitted | Low fit: lighting and harness calculators are not mechatronic co-design resources. |
 | [awesome-industrial/awesome-industrial-automation](https://github.com/awesome-industrial/awesome-industrial-automation) | Pushed 2026-12-17; 9 stars | `contributing.md`: industrial automation, PLC, SCADA, IIoT software; generated README | Not submitted | Out of scope and low weight. |
 | [GaetanoLongo/PowerElectronics](https://github.com/GaetanoLongo/PowerElectronics) | Pushed 2026-12-01; 126 stars | No contribution file found; README lists free courses, vendor resources, SPICE and tools | Not submitted | Low fit: power electronics and switched-mode supplies, not auxiliary-lighting calculations. |
+| [wbierbower/awesome-physics](https://github.com/wbierbower/awesome-physics) | Pushed 2026-11-05; 666 stars; 20 open PRs before submission; merged PRs #10 (physics calculators), #17 (photonics solver) and #22 (PhotonCalc) on 2026-11-05 | `CONTRIBUTING.md`: fork and PR; link to the software repository; short description; explain why it belongs; new categories via issue | [PR #45 open](https://github.com/wbierbower/awesome-physics/pull/45); 1 commit, 1 file, +1 line at the end of `Optics`; discloses affiliation; no new category | Submitted. Await maintainer review; not merged. |
+| [ad-si/awesome-3d-printing](https://github.com/ad-si/awesome-3d-printing) | Pushed 2026-11-25; 2,214 stars; 21 open PRs at check time | `contributing.md`: project at least 4 months old, and at least 100 stars or independent third-party coverage; disclose affiliation | Not submitted | Calculator repository was created 2026-12-18 with 0 stars; no independent coverage found. Does not meet eligibility. |
 
 ## Rule
 
-External PR submission is a public action and requires user approval of the exact target and wording. PR #43 was submitted on 2026-12-18 after that approval. PR #26 and PR #64 followed the user's explicit "继续" instructions, keeping one project per list and disclosing the DXZ relationship. Do not promote or duplicate these contributions elsewhere without approval.
+External PR submission is a public action and requires user approval of the exact target and wording. PR #43 was submitted on 2026-12-18 after that approval. PR #26, PR #64 and PR #45 followed the user's explicit "继续" instructions, keeping one project per list and disclosing the DXZ relationship. Do not promote or duplicate these contributions elsewhere without approval.
