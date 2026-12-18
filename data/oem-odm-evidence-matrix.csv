@@ -1,0 +1,9 @@
+stage,evidence_class,required_question,acceptance_source,validity_note
+Requirement,Requirement matrix,Which market function voltage and mounting are defined?,Customer specification and applicable law,Requirements change triggers requalification
+Design,Optical design record,Which distribution requirement is targeted?,Measured beam evidence,Commercial label is not evidence
+Design,Electrical design record,What are measured current and voltage under load?,Product test condition,Nominal voltage is not test voltage
+Validation,Environmental report,Which standard version and mounting profile were used?,Current applicable standard and product spec,Scope limits claim
+Validation,Photometric report,What geometry and operating condition were used?,Measurement method and report,Index entry is not report
+Production,Control plan,Which characteristics are controlled in production?,Customer and process requirements,Program dependent
+Production,Measurement capability,Can the measurement system support the tolerance?,MSA where applicable,Method dependent
+Change control,ECN PCN record,What is the impact of the change?,Configuration and change-control plan,Requalification may be required

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this engineering guide, standards map, or test-record index, please cite this repository."
+title: "DXZ Automotive Lighting Engineering Guide"
+abstract: "Open engineering reference for LED driving, work, off-road and forklift lighting: photometry, beam patterns, electrical systems, IP testing, regulations and OEM/ODM validation."
+authors:
+  - name: "DXZ Lighting"
+    website: "https://dxzchina.com/"
+version: 0.1.0
+date-released: 2026-12-18
+url: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
+repository-code: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
+license: MIT
+keywords:
+  - automotive lighting
+  - LED work light
+  - off-road lighting
+  - forklift lighting
+  - photometry
+  - IP protection
+  - ECE
+  - SAE
+  - OEM ODM
+preferred-citation:
+  type: software
+  title: "DXZ Automotive Lighting Engineering Guide"
+  authors:
+    - name: "DXZ Lighting"
+  year: 2026
+  version: 0.1.0
+  url: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"

@@ -1,0 +1,13 @@
+record_family,model_or_sample,test_types,source_scope,publication_status,claim_boundary
+FR-INTEGRATING-SPHERE,TER-45C,"Integrating sphere; electrical parameter; photometric report",Internal lab library,Index only,Not a published product specification
+FR-INTEGRATING-SPHERE,BF45-3,"Integrating sphere; electrical parameter; photometric report",Internal lab library,Index only,Not a published product specification
+FR-INTEGRATING-SPHERE,BF45-4,"Integrating sphere; electrical parameter; photometric report",Internal lab library,Index only,Not a published product specification
+FR-INTEGRATING-SPHERE,BF5-6,"Integrating sphere; electrical parameter; photometric report",Internal lab library,Index only,Not a published product specification
+FR-DARKROOM-ILLUMINANCE,TER-45C,"Darkroom illuminance; beam map",Internal lab library,Index only,Requires measurement geometry before use
+FR-DARKROOM-ILLUMINANCE,BF45-3,"Darkroom illuminance; beam map",Internal lab library,Index only,Requires measurement geometry before use
+FR-DARKROOM-ILLUMINANCE,LP-4.5C01,"Darkroom illuminance; beam photo",Internal lab library,Index only,Requires measurement geometry before use
+FR-ENVIRONMENTAL,TER-45C,"High/low temperature; dust; negative pressure; rain; salt spray; vibration; ageing",Internal lab library,Index only,Test names are not quality badges
+FR-ENVIRONMENTAL,BF45-3,"High/low temperature; dust; negative pressure; rain; salt spray; vibration; ageing",Internal lab library,Index only,Test names are not quality badges
+FR-ENVIRONMENTAL,BF5-6,"High/low temperature; dust; negative pressure; rain; salt spray; vibration; ageing",Internal lab library,Index only,Test names are not quality badges
+FR-CERTIFICATION,ROHS,"RoHS report family",Internal certificate library,Index only,Check revision and product scope
+FR-CERTIFICATION,ECE,"ECE approval family",Internal certificate library,Index only,Check series supplement and approval document

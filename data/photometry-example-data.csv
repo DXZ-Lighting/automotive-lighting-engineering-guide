@@ -1,0 +1,6 @@
+case_id,description,input_intensity_cd,input_target_lux,incidence_deg,distance_m,width_m,beam_angle_deg,condition,source_type
+PE-001,Throw distance to 5 lux,12000,5,0,49.0,,,Point source perpendicular no losses,derived_formula
+PE-002,Throw distance to 1 lux,12000,1,0,109.5,,,Point source perpendicular no losses,derived_formula
+PE-003,Throw distance at 60 degree incidence,1000,5,60,10.0,,,Point source angled surface no losses,derived_formula
+PE-004,Beam angle from width at 10 m,,,,,10,20,90.0,Centered symmetric beam geometry,derived_formula
+PE-005,Width from 90 degree beam at 10 m,,,,,10,,20.0,Centered symmetric beam geometry,derived_formula
