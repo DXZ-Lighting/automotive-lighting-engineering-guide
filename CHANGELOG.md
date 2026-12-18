@@ -14,6 +14,7 @@ All notable changes to this engineering guide are documented here.
 - OEM/ODM validation workflow and evidence checklist.
 - Redacted test-record index and example datasets.
 - Interlinks to the official DXZ Research Library and LED Work Light Selector.
+- Third-party contribution opened after approval: [awesome_photonics PR #43](https://github.com/joamatab/awesome_photonics/pull/43), adding the calculators and this engineering guide under "other links".
 
 ### Notes
 

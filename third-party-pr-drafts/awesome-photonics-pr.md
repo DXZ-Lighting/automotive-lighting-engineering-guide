@@ -1,4 +1,4 @@
-# Draft PR for joamatab/awesome_photonics
+# Submitted PR for joamatab/awesome_photonics
 
 Target repository: https://github.com/joamatab/awesome_photonics
 
@@ -38,4 +38,8 @@ Links:
 
 ## Submission status
 
-Not submitted. Await explicit user approval of target and wording.
+Submitted after user approval: [PR #43](https://github.com/joamatab/awesome_photonics/pull/43).
+
+Status checked 2026-12-18: open, not a draft. Base `joamatab:master`, head `DXZ-Lighting-Admin:add-dxz-lighting-resources`, 1 commit, 1 changed file, 2 additions, 0 deletions.
+
+The branch lives in the fork `DXZ-Lighting-Admin/awesome_photonics`. The upstream list is not changed unless the maintainer merges the PR.
