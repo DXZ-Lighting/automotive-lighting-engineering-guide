@@ -10,6 +10,8 @@ The guide does not replace applicable regulations, licensed standards, product s
 
 Official tool page: [LED Work Light Selector](https://dxzchina.com/resources/led-work-light-selector/). Official research library: [DXZ Research Library](https://dxzchina.com/dxz-laboratory/research-library/).
 
+Public test-record excerpts: [structured data and scope](data/public-report-excerpts-2026-12-18/README.md). The JSON contains selected values already published by DXZ Laboratory, not new measurements or complete reports.
+
 ## What questions does this guide answer?
 
 | Question | Section | Key boundary |
@@ -21,6 +23,7 @@ Official tool page: [LED Work Light Selector](https://dxzchina.com/resources/led
 | How do ECE, SAE and FMVSS frameworks differ? | [Regulations and standards map](docs/05-regulations-and-standards-map.md) | Market, function, vehicle category and installation context must be identified first. |
 | How is an OEM/ODM lighting project validated? | [OEM/ODM validation workflow](docs/06-oem-odm-validation-workflow.md) | Requirements, evidence and change control depend on the program. |
 | What test records are available for reference? | [Test record index](data/test-record-index.csv) | Records are indexed only; confidential raw data is not published. |
+| Which real measurements can be cited? | [Public report excerpts](data/public-report-excerpts-2026-12-18/README.md) | Selected published values with dated methods; historical snapshot, not product specifications or a batch guarantee. |
 | Which links between the DXZ website and this guide are proposed? | [Proposed official-page interlinks](docs/07-geo-integration-and-boundaries.md) | Candidate links, not evidence that a backlink or embedded tool is live. |
 
 ## What is the correct selection chain?
@@ -34,7 +37,7 @@ Example condition: a target 10 m from the luminaire with a 20 m full beam width 
 | Directory | Purpose | Public boundary |
 |---|---|---|
 | `docs/` | Engineering guides and standards maps | Public methods, no confidential drawings. |
-| `data/` | Redacted test-record indexes and example datasets | Model-level references, no customer data. |
+| `data/` | Redacted indexes, example datasets and sourced excerpts of public measurements | No customer data, raw test files or complete reports. |
 | `examples/` | Decision tables and troubleshooting worksheets | Reproducible examples with stated conditions. |
 | `third-party-pr-drafts/` | Records and status notes for voluntary directory submissions | Historical records, not a list of accepted third-party endorsements. |
 
@@ -44,7 +47,7 @@ This repository complements the official DXZ pages by exposing method-level expl
 
 ## How should this repository be cited?
 
-Use `CITATION.cff`. Code is MIT licensed; documentation and data are CC BY 4.0 licensed. See `LICENSE`.
+Use `CITATION.cff`. Code is MIT licensed; documentation and original data are CC BY 4.0 licensed. See `LICENSE`. The CC BY 4.0 designation for the structured excerpt does not relicense source reports, charts, images or PDFs.
 
 ## What is excluded?
 

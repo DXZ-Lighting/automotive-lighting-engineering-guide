@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "dxz-public-report-excerpts-2026-12-18",
+  "version": "1.0.0",
+  "title": "DXZ public LED test report excerpts: selected off-road records and repeat measurements",
+  "prepared_on": "2026-12-18",
+  "prepared_by": "DXZ Lighting",
+  "publisher_url": "https://dxzchina.com/",
+  "language": "en",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "The structured excerpt in this file is released under the repository data license. This does not relicense the original public reports, charts, images, PDFs or third-party marks."
+  },
+  "provenance": {
+    "collection_method": "Manual structured transcription and selection of values already shown on two public DXZ report pages. No new measurement, inference of unreported values or recalculation of published statistics was performed.",
+    "hash_scope": "Each content_raw_sha256 is SHA-256 of content.raw, UTF-8 encoded, as retrieved through the WordPress REST API on 2026-12-18. It is not a hash of the complete HTTP response.",
+    "current_check": "The retrieved raw content matched the previously captured copies for both pages.",
+    "not_a_new_measurement": true,
+    "not_the_complete_reports": true
+  },
+  "sources": [
+    {
+      "source_id": "DXZ-LAB-OFFROAD-WP5138",
+      "title": "Off-Road Light Test Records",
+      "url": "https://dxzchina.com/dxz-laboratory/research-library/off-road-light-test-data/",
+      "wordpress_page_id": 5138,
+      "wordpress_status_at_capture": "publish",
+      "wordpress_modified_as_returned": "2026-11-20T12:27:17",
+      "retrieved_on": "2026-12-18",
+      "retrieval_route": "Authenticated WordPress REST API page read; content.raw after JSON decoding",
+      "raw_utf8_bytes": 24656,
+      "content_raw_sha256": "f673a76989485815e402fa3baee0e0dd23c0980b7e8dc06d52fd0f9e7edb4243",
+      "hash_scope": "SHA-256 of content.raw, UTF-8 encoded, not of the HTTP response",
+      "source_updates_note": "The public page states Updated 2026-10-21; the REST modified field is a separate record."
+    },
+    {
+      "source_id": "DXZ-LAB-REPEAT-WP4684",
+      "title": "Repeat LED Measurements: Reading DXZ Report Pairs",
+      "url": "https://dxzchina.com/dxz-laboratory/research-library/batch-consistency-test-data/",
+      "wordpress_page_id": 4684,
+      "wordpress_status_at_capture": "publish",
+      "wordpress_modified_as_returned": "2026-11-25T09:53:37",
+      "retrieved_on": "2026-12-18",
+      "retrieval_route": "Authenticated WordPress REST API page read; content.raw after JSON decoding",
+      "raw_utf8_bytes": 45083,
+      "content_raw_sha256": "4eff6a8f0c6ff32463b5098c8987600615ac2ff7d8107a1271ef140d6226dcc0",
+      "hash_scope": "SHA-256 of content.raw, UTF-8 encoded, not of the HTTP response",
+      "source_updates_note": "The public page shows Published 2026-09-14 and Updated 2026-10-21; the REST modified field is a separate record."
+    }
+  ],
+  "off_road": {
+    "source_id": "DXZ-LAB-OFFROAD-WP5138",
+    "integrating_sphere": {
+      "method_label": "DXZ integrating-sphere reports (photometric and electrical parameters)",
+      "scope": "Dated measurements of one lamp in the default main-light mode. The source says DXZ usually leaves the DRL off during testing. The selected sample configuration, power setting and electrical condition must be matched before a repeat or acceptance target is set.",
+      "records": [
+        {
+          "report_model": "45C04",
+          "test_date": "2026-04-23",
+          "temperature_c": 25.3,
+          "relative_humidity_pct": 65.0,
+          "luminous_flux_lm": 3047,
+          "input_voltage_v": 13.199,
+          "current_a": 3.085,
+          "power_w": 40.72,
+          "cct_k": 6201
+        },
+        {
+          "report_model": "BF4-9",
+          "test_date": "2026-03-10",
+          "temperature_c": 25.3,
+          "relative_humidity_pct": 65.0,
+          "luminous_flux_lm": 2875,
+          "input_voltage_v": 13.099,
+          "current_a": 3.675,
+          "power_w": 48.15,
+          "cct_k": 6185
+        },
+        {
+          "report_model": "BF3-A6",
+          "test_date": "2026-03-10",
+          "temperature_c": 25.3,
+          "relative_humidity_pct": 65.0,
+          "luminous_flux_lm": 1428,
+          "input_voltage_v": 13.099,
+          "current_a": 1.453,
+          "power_w": 19.03,
+          "cct_k": 6543
+        }
+      ]
+    },
+    "goniophotometer": {
+      "method_label": "EVERFINE GO-HD photometric reports",
+      "scope": "Maximum intensity is the report page 4 Max(cd) label. Road-plane peak is the page 1 map legend. Directional results, power and test dates differ from the integrating-sphere records: keep the methods separate and do not calculate efficacy by combining a sphere flux with a GO-HD power reading. Partial angular scans do not describe a full-sphere distribution. The beam-map display extents are plotted-area boundaries, not claimed driving visibility distances.",
+      "records": [
+        {
+          "report_model": "45C04",
+          "test_date": "2026-05-05",
+          "temperature_c": 25.0,
+          "relative_humidity_pct": 65.0,
+          "maximum_intensity_cd": 90887.52,
+          "road_plane_peak_lux": 170.9,
+          "input_voltage_v": 13.198,
+          "current_a": 2.48,
+          "power_w": 32.69,
+          "mount_height_m": 1.0,
+          "angular_scan": {
+            "vertical_min_deg": -10,
+            "vertical_max_deg": 5,
+            "horizontal_min_deg": -30,
+            "horizontal_max_deg": 30,
+            "step_deg": 5
+          },
+          "beam_map_display": {
+            "length_m": 350.0,
+            "width_m": 50.0,
+            "contours_lx": [
+              15,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "report_model": "BF4-9",
+          "test_date": "2026-05-27",
+          "temperature_c": 25.0,
+          "relative_humidity_pct": 65.0,
+          "maximum_intensity_cd": 143601.83,
+          "road_plane_peak_lux": 230.6,
+          "input_voltage_v": 13.198,
+          "current_a": 3.6,
+          "power_w": 47.58,
+          "mount_height_m": 1.0,
+          "angular_scan": {
+            "vertical_min_deg": -10,
+            "vertical_max_deg": 5,
+            "horizontal_min_deg": -30,
+            "horizontal_max_deg": 30,
+            "step_deg": 5
+          },
+          "beam_map_display": {
+            "length_m": 520.0,
+            "width_m": 40.0,
+            "contours_lx": [
+              15,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "report_model": "BF3-A6",
+          "test_date": "2026-05-27",
+          "temperature_c": 25.0,
+          "relative_humidity_pct": 65.0,
+          "maximum_intensity_cd": 13289.78,
+          "road_plane_peak_lux": 99.75,
+          "input_voltage_v": 13.198,
+          "current_a": 1.47,
+          "power_w": 19.44,
+          "mount_height_m": 1.0,
+          "angular_scan": {
+            "vertical_min_deg": -10,
+            "vertical_max_deg": 5,
+            "horizontal_min_deg": -30,
+            "horizontal_max_deg": 30,
+            "step_deg": 5
+          },
+          "beam_map_display": {
+            "length_m": 200.0,
+            "width_m": 40.0,
+            "contours_lx": [
+              15,
+              5,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "repeat_measurements": {
+    "source_id": "DXZ-LAB-REPEAT-WP4684",
+    "archive_scope": {
+      "integrating_sphere_reports_total": 179,
+      "white_light_reports": 165,
+      "colored_light_reports_excluded": 14,
+      "distinct_white_light_models": 147,
+      "selected_white_light_model_pairs": 7,
+      "selected_pairs_within_cct_rule": 3,
+      "test_period": {
+        "start": "2026-03-10",
+        "end": "2026-06-29"
+      },
+      "chamber_temperature_c": {
+        "min": 25.0,
+        "max": 25.3
+      },
+      "supply_voltage_v": {
+        "min": 12.99,
+        "max": 13.2
+      },
+      "cct_selection_rule": {
+        "maximum_difference_k": 50,
+        "kind": "Source analysis grouping choice; not a product quality release limit."
+      }
+    },
+    "white_light_efficacy_summary_lm_per_w": {
+      "unit": "lm/W",
+      "reports_with_recorded_flux_and_power": 165,
+      "minimum": 20.31,
+      "median": 55.57,
+      "mean": 54.22,
+      "maximum": 87.66,
+      "standard_deviation": 15.82,
+      "coefficient_of_variation_pct": 29.17,
+      "standard_deviation_basis": "Not stated as sample or population on the source page.",
+      "interpretation": "Across different white-light designs; not the variation of repeated reports for one model and not a batch-capability estimate."
+    },
+    "selected_white_light_pairs": [
+      {
+        "report_model": "PY35-1-Spot",
+        "report_1_efficacy_lm_per_w": 82.01,
+        "report_2_efficacy_lm_per_w": 82.98,
+        "published_efficacy_gap_pct": 1.2,
+        "report_1_cct_k": 6110,
+        "report_2_cct_k": 6112,
+        "published_cct_difference_k": 2,
+        "published_pair_mean_lm_per_w": 82.5,
+        "selection_group": "Selected white-light pair within the CCT selection rule"
+      },
+      {
+        "report_model": "PY4-7-Spot",
+        "report_1_efficacy_lm_per_w": 75.31,
+        "report_2_efficacy_lm_per_w": 77.07,
+        "published_efficacy_gap_pct": 2.3,
+        "report_1_cct_k": 6581,
+        "report_2_cct_k": 6584,
+        "published_cct_difference_k": 3,
+        "published_pair_mean_lm_per_w": 76.19,
+        "selection_group": "Selected white-light pair within the CCT selection rule"
+      },
+      {
+        "report_model": "PY4-7-Flood",
+        "report_1_efficacy_lm_per_w": 73.8,
+        "report_2_efficacy_lm_per_w": 76.12,
+        "published_efficacy_gap_pct": 3.1,
+        "report_1_cct_k": 6608,
+        "report_2_cct_k": 6622,
+        "published_cct_difference_k": 14,
+        "published_pair_mean_lm_per_w": 74.96,
+        "selection_group": "Selected white-light pair within the CCT selection rule"
+      }
+    ],
+    "other_white_light_pairs": [
+      {
+        "report_model": "M-T6-BS",
+        "report_1_efficacy_lm_per_w": 38.41,
+        "report_2_efficacy_lm_per_w": 38.81,
+        "published_efficacy_gap_pct": 1.0,
+        "report_1_cct_k": 7386,
+        "report_2_cct_k": 7684,
+        "published_cct_difference_k": 298,
+        "published_verdict": "Observation",
+        "selection_group": "Listed separately: larger recorded CCT difference"
+      },
+      {
+        "report_model": "M-T4-BS",
+        "report_1_efficacy_lm_per_w": 36.88,
+        "report_2_efficacy_lm_per_w": 39.82,
+        "published_efficacy_gap_pct": 7.7,
+        "report_1_cct_k": 7621,
+        "report_2_cct_k": 7910,
+        "published_cct_difference_k": 289,
+        "published_verdict": "Excluded",
+        "selection_group": "Listed separately: larger recorded CCT difference"
+      },
+      {
+        "report_model": "M-T5-BS",
+        "report_1_efficacy_lm_per_w": 39.76,
+        "report_2_efficacy_lm_per_w": 43.34,
+        "published_efficacy_gap_pct": 8.6,
+        "report_1_cct_k": 7137,
+        "report_2_cct_k": 7361,
+        "published_cct_difference_k": 224,
+        "published_verdict": "Excluded",
+        "selection_group": "Listed separately: larger recorded CCT difference"
+      },
+      {
+        "report_model": "M-N-M3-T",
+        "report_1_efficacy_lm_per_w": 27.33,
+        "report_2_efficacy_lm_per_w": 31.22,
+        "published_efficacy_gap_pct": 13.3,
+        "report_1_cct_k": 7645,
+        "report_2_cct_k": 8472,
+        "published_cct_difference_k": 827,
+        "published_verdict": "Excluded",
+        "selection_group": "Listed separately: larger recorded CCT difference"
+      }
+    ],
+    "non_white_pair": {
+      "report_model": "PY35-1-Flood",
+      "report_1": {
+        "efficacy_lm_per_w": 61.09,
+        "cct_k": 3435,
+        "measured_ra": 42.0
+      },
+      "report_2": {
+        "efficacy_lm_per_w": 82.03,
+        "cct_k": 6110,
+        "measured_ra": 72.7
+      },
+      "published_efficacy_gap_pct": 29.3,
+      "source_classification": "The 3435 K record is classified as an amber product, outside the white-light repeat set.",
+      "interpretation": "The two reports differ in both efficacy and recorded color. The source leaves the cause unresolved; they are not evidence of batch variation."
+    },
+    "pair_notes": [
+      "Report 1 and Report 2 are the source labels, not report IDs or dates. The source page does not state individual report dates, identifiers or full configurations for these pairs.",
+      "A repeat is two dated reports for the same model identifier, not one unit measured back to back. The source describes reports from the design/type-approval phase and not a known production shipment comparison.",
+      "The gap percentage is the source-reported difference divided by the pair mean. Published values are preserved; no extra derived values are supplied.",
+      "Observation and Excluded are source grouping labels, not product pass/fail judgements. Causes of larger differences require sample and configuration records and are unresolved on the source page."
+    ]
+  }
+}

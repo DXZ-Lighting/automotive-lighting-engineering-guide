@@ -2,6 +2,18 @@
 
 All notable changes to this engineering guide are documented here.
 
+## 0.2.0 - 2026-12-18
+
+### Added
+
+- `data/public-report-excerpts-2026-12-18/`: a versioned, typed JSON excerpt of selected values already public on the Off-Road Light Test Records and Repeat LED Measurements report pages. Includes 3 integrating-sphere records, 3 EVERFINE GO-HD records, 7 white-light repeat pairs, the source efficacy summary and 1 separately classified non-white pair.
+- A data dictionary separating measured quantities from published analysis values, with source URLs, WP page IDs, capture date, raw-content SHA-256 and explicit method, configuration and batch-scope limits. The source page's `M-N-M3-T` label is preserved as published.
+- Fixed-value transcription tests in `tests/test_public_report_excerpts.py` for key measurements, units, row counts, label orientation and missing-value handling. These are local repository tests, not new laboratory measurements or CI runs.
+
+### Notes
+
+- This is a snapshot of excerpts, not complete reports, raw laboratory files, charts or PDFs. No new measurement or additional statistics were produced. Repository data licensing does not relicense the original report assets. No tagged GitHub release is implied by this version entry.
+
 ## 0.1.0 - 2026-12-18
 
 ### Added
