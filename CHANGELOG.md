@@ -2,6 +2,23 @@
 
 All notable changes to this engineering guide are documented here.
 
+## Unreleased — 2026-12-19
+
+### Added
+
+- A README entry point to the official DXZ tools and public laboratory records: the Resources hub, Throw Distance and DC Voltage Drop Calculator, LED Work Light Selector, DXZ Laboratory, Research Library, Off-Road Light Test Records, Repeat LED Measurements and EVERFINE GO-HD methodology. These are official destinations; the repository remains the methods and scope layer.
+- Twelve official DXZChina.com public pages now link to specific repository methods, checklists, indexes or structured excerpts. The checked backlinks and their reader tasks are recorded in `docs/07-geo-integration-and-boundaries.md`.
+
+### Changed
+
+- The README maintenance date is now 2026-12-19, and the GEO status now points to the published-link record rather than treating every website-to-guide link as merely proposed.
+- `docs/07-geo-integration-and-boundaries.md` now distinguishes anonymous public-HTML checks made on 2026-12-19 from unverified proposals and unavailable datasets. The selector FAQ page was not edited or newly verified for direct guide-doc links in this update.
+
+### Notes
+
+- No change to existing measurements, structured excerpt values, CSV schemas, tests, citation metadata or the published 0.2.0 release identity. This is documentation maintenance, not a new release or a new laboratory measurement.
+- Verification was by anonymous HTTP GET and HTML inspection, not a visual browser review or a claim of indexing. The checklist, worksheet and evidence-matrix links remain general planning aids, not signed acceptance records or measured forklift/excavator data.
+
 ## 0.2.0 - 2026-12-18
 
 ### Added
