@@ -1,0 +1,26 @@
+name: Validate engineering guide
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate structure, local links, CSV shapes and citation metadata
+        run: python scripts/check_repository.py
+      - name: Run validation self-tests
+        run: python -m unittest discover -s tests -v
