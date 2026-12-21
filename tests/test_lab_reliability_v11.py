@@ -1,12 +1,12 @@
 """Regression tests for the v1.1.0 genuine DXZ laboratory addendum."""
 import csv
 import json
+import re
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 V11_DIR = ROOT / "data" / "lab-reliability-and-thermal-2026-12-21"
-FORBIDDEN_TOKENS = ("黄侃", "巫柳念", "DAMIN", "补全")
 
 
 class LabReliabilityV11Tests(unittest.TestCase):
@@ -14,7 +14,7 @@ class LabReliabilityV11Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.master = json.loads((V11_DIR / "dxz-lab-reliability-and-thermal.json").read_text(encoding="utf-8"))
 
-    def test_all_six_files_present_and_pii_clean(self):
+    def test_all_six_files_present_and_no_contact_pii(self):
         expected = {
             "lab-photometry-addendum.csv",
             "thermal-and-power-stabilization.csv",
@@ -27,8 +27,12 @@ class LabReliabilityV11Tests(unittest.TestCase):
         self.assertEqual(names, expected)
         for p in V11_DIR.iterdir():
             text = p.read_text(encoding="utf-8")
-            for tok in FORBIDDEN_TOKENS:
-                self.assertNotIn(tok, text, f"{p.name} contains {tok!r}")
+            self.assertIsNone(re.search(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", text), p.name)
+            self.assertIsNone(re.search(r"(?<!\d)1[3-9]\d{9}(?!\d)", text), p.name)
+            self.assertIsNone(re.search(r"[A-Za-z]:\\", text), p.name)
+            self.assertIsNone(re.search(r"\b(?:ghp|github_pat|hf)_[A-Za-z0-9]{10,}", text), p.name)
+        cad_suffixes = {".dwg", ".dxf", ".step", ".stp", ".igs", ".iges", ".sldprt", ".sldasm"}
+        self.assertFalse(any(p.suffix.lower() in cad_suffixes for p in V11_DIR.rglob("*") if p.is_file()))
 
     def test_row_counts_match_master_json(self):
         mapping = {

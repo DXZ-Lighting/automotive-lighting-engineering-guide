@@ -1,0 +1,39 @@
+{
+  "title": "DXZ Open Photometric Lab: Automotive LED Light Measurement & Reliability Dataset",
+  "upload_type": "dataset",
+  "description": "<p>DXZ Open Photometric Lab publishes normalised, reusable measurements of automotive LED driving lights, work lights and related luminaires: integrating-sphere photometry, EVERFINE GO-HD darkroom beam records, DC power and thermal-stabilisation logs, a measured 12 V versus 24 V comparison, and environmental reliability qualification results.</p><p><strong>What version 1.1.0 contains.</strong> The v1.0.0 public-evidence snapshot contributes 54 photometric records (20 laboratory-report rows and 34 official guide-table rows) for 46 distinct models, a 55-model inventory, supporting electrical, beam-map, CCT, repeatability and conflict tables. The v1.1.0 in-house laboratory addendum adds 14 EVERFINE integrating-sphere records and 14 EVERFINE GO-HD 10 m darkroom records for 14 models (11 new and 3 cross-verified), bringing coverage to 57 distinct models with photometric rows. It also adds 15 rows of continuous DC power-analyzer stabilisation logs and one-hour infrared housing surface temperatures for 14 models, a same-day measured 12 V versus 24 V comparison for one model (DXZ-B-034-Round), and 175 environmental, aging and ingress qualification records. In total 17 CSV tables and machine-readable JSON records are included with their field definitions and provenance notes.</p><p><strong>Measurements, derived values and limits.</strong> Measured, source-derived, estimated and catalogue figures are labelled separately; do not treat a derived or estimated value as a measurement. The v1.0.0 guide-table photometry is a 13.2 V class. Its estimated-values table has 11 current entries (seven at 24.0 V and voltage-adjusted 12.0 V / 14.4 V entries for two models) and every one is explicitly labelled an estimate. The v1.1.0 measured 12 V versus 24 V comparison covers one model only. Reliability rows report the conditions and verdicts found in the in-house records. These are not accredited ECE or SAE type approvals, not LM-80/TM-21 long-term lumen-maintenance curves, not per-batch repeatability statistics and not product specifications or guarantees.</p><p><strong>Provenance and compliance.</strong> The addendum was extracted from 10 genuine DXZ in-house laboratory report folders. Staff names were redacted, customer details and CAD drawings were removed, and no synthetic or template-backfilled reports are included. The release is intended for engineering research, benchmarking, data journalism and reproducible analysis.</p><p><strong>Reuse.</strong> Documentation and original data are offered under CC BY 4.0; repository source code remains MIT. Underlying third-party standards and source reports are not relicensed. Cite the dataset DOI together with the version and read the repository README and dataset notes for methods and boundaries.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.1.0",
+  "creators": [
+    {
+      "name": "DXZ Open Photometric Lab",
+      "affiliation": "Guangdong DXZ Lighting Technology Co., Ltd."
+    }
+  ],
+  "keywords": [
+    "automotive lighting",
+    "LED photometry",
+    "goniophotometer",
+    "integrating sphere",
+    "thermal stabilization",
+    "environmental reliability",
+    "12V 24V DC",
+    "EVERFINE GO-HD",
+    "luminous flux",
+    "luminous intensity",
+    "correlated colour temperature",
+    "open dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://dxzchina.com/resources/led-light-measurement-database/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://github.com/DXZ-Lighting/automotive-lighting-calculators",
+      "relation": "isReferencedBy"
+    }
+  ]
+}
