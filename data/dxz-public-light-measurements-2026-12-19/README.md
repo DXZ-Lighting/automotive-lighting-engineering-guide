@@ -23,6 +23,8 @@ page. Values that were derived rather than printed are labelled as such.
 | --- | ---: |
 | `products.csv` | 55 |
 | `photometric-records.csv` | 54 |
+| `photometric-records-lab.csv` | 20 |
+| `photometric-records-blog.csv` | 34 |
 | `power-analyzer-records.csv` | 3 |
 | `beam-map-summary.csv` | 3 |
 | `repeat-pairs.csv` | 8 |
@@ -39,6 +41,10 @@ page. Values that were derived rather than printed are labelled as such.
 
 The two split photometric files are exact partitions of `photometric-records.csv` by
 `source_type`. Concatenating them reproduces the master file.
+
+Companion current-draw summary: [`../published-current.csv`](../published-current.csv)
+(32 readings across 29 models, combining the 31 current-bearing rows from this snapshot
+with one 20C01 bench reading from the wiring guide).
 
 ## Evidence tiers and inclusion status
 

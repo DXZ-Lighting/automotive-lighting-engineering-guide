@@ -96,7 +96,7 @@
     {
       "@type": "DataDownload",
       "name": "products.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/products.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/products.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -104,7 +104,7 @@
     {
       "@type": "DataDownload",
       "name": "photometric-records.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/photometric-records.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/photometric-records.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -112,7 +112,7 @@
     {
       "@type": "DataDownload",
       "name": "power-analyzer-records.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/power-analyzer-records.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/power-analyzer-records.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -120,7 +120,7 @@
     {
       "@type": "DataDownload",
       "name": "beam-map-summary.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/beam-map-summary.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/beam-map-summary.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -128,7 +128,7 @@
     {
       "@type": "DataDownload",
       "name": "repeat-pairs.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/repeat-pairs.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/repeat-pairs.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -136,7 +136,7 @@
     {
       "@type": "DataDownload",
       "name": "archive-cct-groups.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/archive-cct-groups.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/archive-cct-groups.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -144,7 +144,7 @@
     {
       "@type": "DataDownload",
       "name": "archive-statistics.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/archive-statistics.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/archive-statistics.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -152,7 +152,7 @@
     {
       "@type": "DataDownload",
       "name": "ansi-cct-reference.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/ansi-cct-reference.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/ansi-cct-reference.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -160,7 +160,7 @@
     {
       "@type": "DataDownload",
       "name": "estimated-values.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/estimated-values.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/estimated-values.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -168,7 +168,7 @@
     {
       "@type": "DataDownload",
       "name": "conflicts.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/conflicts.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/conflicts.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -176,7 +176,7 @@
     {
       "@type": "DataDownload",
       "name": "photometric-records-lab.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/photometric-records-lab.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/photometric-records-lab.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -184,7 +184,7 @@
     {
       "@type": "DataDownload",
       "name": "photometric-records-blog.csv",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/photometric-records-blog.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/photometric-records-blog.csv",
       "encodingFormat": "text/csv",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -192,7 +192,7 @@
     {
       "@type": "DataDownload",
       "name": "dxz-public-light-measurements.json",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/dxz-public-light-measurements.json",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/dxz-public-light-measurements.json",
       "encodingFormat": "application/json",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -200,7 +200,7 @@
     {
       "@type": "DataDownload",
       "name": "dxz-public-light-measurements.schema.json",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/dxz-public-light-measurements.schema.json",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/dxz-public-light-measurements.schema.json",
       "encodingFormat": "application/json",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -208,7 +208,7 @@
     {
       "@type": "DataDownload",
       "name": "dataset-schema.json",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/dataset-schema.json",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/dataset-schema.json",
       "encodingFormat": "application/json",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
@@ -216,10 +216,18 @@
     {
       "@type": "DataDownload",
       "name": "dxz-public-light-measurements-jsonld.json",
-      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/dxz-public-light-measurements-2026-12-19/dxz-public-light-measurements-jsonld.json",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/dxz-public-light-measurements-jsonld.json",
       "encodingFormat": "application/json",
       "datePublished": "2026-12-19",
       "dateModified": "2026-12-19"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "published-current.csv",
+      "contentUrl": "https://raw.githubusercontent.com/DXZ-Lighting/automotive-lighting-engineering-guide/main/data/published-current.csv",
+      "encodingFormat": "text/csv",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21"
     }
   ],
   "subjectOf": "https://dxzchina.com/resources/led-light-measurement-database/",

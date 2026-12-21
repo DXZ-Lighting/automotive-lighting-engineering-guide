@@ -4,6 +4,9 @@ All notable changes to this engineering guide are documented here.
 
 ## 2026-12-21
 
+- Canonicalise `dataset-schema.json` and `dxz-public-light-measurements-jsonld.json` across both snapshot directories to the 17-distribution schema (16 files under `data/public-light-measurements-2026-12-19/` plus `data/published-current.csv`), matching the live database page and WordPress plugin.
+- Add `photometric-records-lab.csv` (20 rows), `photometric-records-blog.csv` (34 rows) and the `../published-current.csv` companion link to the dataset `README.md`.
+- Update `tests/test_public_measurements.py` and `tests/test_public_downloads.py` to assert 17 distributions and byte-identical mirrors.
 - Restore Dataset distribution paths with a byte-identical compatibility directory and a regression test.
 - Add a sourced current table, project worksheets and calculation examples. The December 19 measurement snapshot is unchanged.
 

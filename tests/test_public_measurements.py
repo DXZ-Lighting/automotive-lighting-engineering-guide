@@ -14,7 +14,11 @@ DATA_DIR = ROOT / "data" / "public-light-measurements-2026-12-19"
 DATASET_ID = "dxz-public-light-measurements-2026-12-19"
 RAW_BASE = (
     "https://raw.githubusercontent.com/DXZ-Lighting/"
-    "automotive-lighting-engineering-guide/main/data/" + DATASET_ID + "/"
+    "automotive-lighting-engineering-guide/main/data/public-light-measurements-2026-12-19/"
+)
+PUBLISHED_CURRENT_URL = (
+    "https://raw.githubusercontent.com/DXZ-Lighting/"
+    "automotive-lighting-engineering-guide/main/data/published-current.csv"
 )
 DB_PAGE_URL = "https://dxzchina.com/resources/led-light-measurement-database/"
 
@@ -206,10 +210,13 @@ class PublicMeasurementTests(unittest.TestCase):
         self.assertEqual(self.schema["url"], DB_PAGE_URL)
         self.assertEqual(self.schema["license"], "https://creativecommons.org/licenses/by/4.0/")
         self.assertTrue(self.schema["isAccessibleForFree"])
-        self.assertEqual(len(self.schema["distribution"]), 16)
+        self.assertEqual(len(self.schema["distribution"]), 17)
         for item in self.schema["distribution"]:
-            self.assertTrue(item["contentUrl"].startswith(RAW_BASE), item["contentUrl"])
-            self.assertNotIn("?", item["contentUrl"])
+            url = item["contentUrl"]
+            self.assertTrue(url.startswith(RAW_BASE) or url == PUBLISHED_CURRENT_URL, url)
+            self.assertNotIn("?", url)
+        mirror_schema = ROOT / "data" / "dxz-public-light-measurements-2026-12-19" / "dataset-schema.json"
+        self.assertEqual((DATA_DIR / "dataset-schema.json").read_bytes(), mirror_schema.read_bytes())
 
     def test_structural_schema_requires_expected_keys(self):
         self.assertEqual(self.struct_schema["$schema"], "http://json-schema.org/draft-07/schema#")
