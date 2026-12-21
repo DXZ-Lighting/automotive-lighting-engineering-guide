@@ -17,7 +17,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "version": "1.0.0",
   "datePublished": "2026-12-19",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-21",
   "isAccessibleForFree": true,
   "inLanguage": "en",
   "keywords": [
@@ -79,6 +79,16 @@
       "@type": "PropertyValue",
       "name": "colour rendering index",
       "unitText": "Ra"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DC input current",
+      "unitText": "A"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "supply voltage",
+      "unitText": "V"
     }
   ],
   "citation": "DXZ Lighting (2026). DXZ Public Light Measurement Database, version 1.0.0. https://dxzchina.com/resources/led-light-measurement-database/",
@@ -212,5 +222,9 @@
       "dateModified": "2026-12-19"
     }
   ],
-  "subjectOf": "https://dxzchina.com/resources/led-light-measurement-database/"
+  "subjectOf": "https://dxzchina.com/resources/led-light-measurement-database/",
+  "sameAs": [
+    "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/tree/main/data/public-light-measurements-2026-12-19",
+    "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
+  ]
 }

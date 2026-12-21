@@ -6,7 +6,17 @@ Last updated: 2026-12-21.
 
 ## Current resources (2026-12-21)
 
-The [six calculators](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/), [measurement downloads](https://dxzchina.com/resources/led-light-measurement-database/#downloads) and [field worksheets](../examples/field-worksheets.md) extend the original link set below. The current table preserves individual test voltages. The excavator example estimates lamp count. The forklift log and OEM forms await project-specific results.
+The [six calculators](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/), [measurement downloads](https://dxzchina.com/resources/led-light-measurement-database/#downloads), [published current table](../data/published-current.csv) (32 readings across 29 models) and [field worksheets](../examples/field-worksheets.md) extend the original link set below.
+
+Round-3 live WordPress updates (2026-12-21) additionally:
+- Fixed dark-on-dark link contrast on the [calculators page](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/) and linked it to the measurement database, current table, formula docs, worksheets and application guides.
+- Added `published-current.csv` and a cross-link section to the [measurement database](https://dxzchina.com/resources/led-light-measurement-database/) so it is no longer isolated inside the site graph.
+- Restored dropped links on [OEM/ODM](https://dxzchina.com/oem-odm/) (`examples/oem-odm-evidence-checklist.md`) and [Excavator Lights](https://dxzchina.com/excavator-lights/) (`work-light-selection-worksheet.md`, `docs/01`, `docs/02`, `docs/03`), with dual GitHub preview + raw CSV download links and inline scannable tables/summaries.
+- Added inline DC voltage-drop formula and worked benchmarks on [How to Wire LED Work Lights](https://dxzchina.com/how-to-wire-led-work-lights/) and [LED Light Bar Wiring Harness & Relay Guide](https://dxzchina.com/led-light-bar-wiring-harness-relay-guide/).
+- Added a 3×3 forklift projection geometry reference table (`d = h ÷ tan(θ)`) and 5-field stationary trial checklist on [Blue Spot vs Red Zone Forklift Lights](https://dxzchina.com/blue-spot-vs-red-zone-forklift-lights/), plus preview/checklist links on the warehouse and buyer-guide forklift posts.
+- Added open-data and methodology links on [In-House Testing Laboratory](https://dxzchina.com/in-house-testing-laboratory/) and expanded [DXZ Laboratory](https://dxzchina.com/dxz-laboratory/).
+
+The excavator example estimates lamp count. The forklift geometry table is trigonometry only, not measured floor trials. The forklift log and OEM forms await project-specific results.
 
 ## Historical check on 2026-12-19
 
