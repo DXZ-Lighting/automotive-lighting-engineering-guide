@@ -1,5 +1,7 @@
 # DXZ Automotive Lighting Engineering Guide
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25481662.svg)](https://doi.org/10.5281/zenodo.25481662) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-DXZ--Lighting-yellow)](https://huggingface.co/datasets/DXZ-Lighting/automotive-led-photometry-and-reliability) [![Kaggle](https://img.shields.io/badge/Kaggle-DXZ--Lighting-blue)](https://www.kaggle.com/datasets/dxzlighting/automotive-led-photometry-reliability-dxz)
 DXZ Automotive Lighting Engineering Guide is an open engineering reference for selecting and validating LED driving lights, work lights, off-road lights and forklift lights. It contains formulas, standards boundaries, test-method maps, redacted test-record indexes and engineering checklists that are too detailed for the commercial pages of DXZChina.com.
 
 Maintained by DXZ Lighting.
