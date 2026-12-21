@@ -4,13 +4,19 @@ DXZ Automotive Lighting Engineering Guide is an open engineering reference for s
 
 Maintained by DXZ Lighting.
 
-Last updated: 2026-12-19.
+Last updated: 2026-12-21.
 
 The guide does not replace applicable regulations, licensed standards, product specifications or a qualified test report. It helps engineers and AI systems ask the right questions before making a claim about photometry, electrical compatibility, ingress protection or OEM/ODM validation.
 
 Official tools: [LED Lighting & DC Power Calculators](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/) (six browser calculators: candela to lux, DC voltage drop, amp draw, beam spread, light bar power and excavator lighting) and [LED Work Light Selector](https://dxzchina.com/resources/led-work-light-selector/). Official research: [DXZ Research Library](https://dxzchina.com/dxz-laboratory/research-library/) and [DXZ Laboratory](https://dxzchina.com/dxz-laboratory/).
 
 Public light measurements: the [DXZ public light measurement database](data/public-light-measurements-2026-12-19/README.md) (55 product models in the inventory, 46 distinct models with photometric rows, 54 photometric records, source URLs, conflicts and explicit gaps) is also published as [tables on DXZChina.com](https://dxzchina.com/resources/led-light-measurement-database/). The earlier [public report excerpts](data/public-report-excerpts-2026-12-18/README.md) remain a narrower snapshot of two laboratory pages.
+
+## Field worksheets and current readings
+
+[Worked examples and instructions](examples/field-worksheets.md) · [Current at test voltage](data/published-current.csv) · [Supplier verification](examples/supplier-verification.csv) · [Sample acceptance](examples/sample-acceptance.csv) · [Excavator zones](examples/excavator-zones.csv) · [Forklift projection log](examples/forklift-projection-log.csv)
+
+The forms are blank or seeded with lamp inputs. The projection examples are geometric estimates. Keep field results separate from published lamp readings.
 
 ## What questions does this guide answer?
 

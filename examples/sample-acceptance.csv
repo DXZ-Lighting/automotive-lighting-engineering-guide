@@ -1,0 +1,11 @@
+project,supplier,sample_id,lot,model,drawing_rev,mode,check,method_or_fixture,test_conditions,agreed_limit,unit,observed_value,instrument_id,calibration_due,evidence_ref,result,deviation_or_retest,reviewer,date,disposition,approval_ref
+,,,,,,,Drawing dimensions and mounting fit,,,,mm,,,,,Pending,,,,Hold,
+,,,,,,,Connector and pinout,,,,,,,,,Pending,,,,Hold,
+,,,,,,,Terminal voltage,,,,V,,,,,Pending,,,,Hold,
+,,,,,,,Steady input current,,,,A,,,,,Pending,,,,Hold,
+,,,,,,,Input power,,,,W,,,,,Pending,,,,Hold,
+,,,,,,,Output after agreed warm-up,,,,lm,,,,,Pending,,,,Hold,
+,,,,,,,Illuminance at agreed position,,,,lx,,,,,Pending,,,,Hold,
+,,,,,,,Environmental test evidence,,,,,,,,,Pending,,,,Hold,
+,,,,,,,Label and lot trace,,,,,,,,,Pending,,,,Hold,
+,,,,,,,Final review,,,,,,,,,Pending,,,,Hold,

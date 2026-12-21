@@ -2,6 +2,11 @@
 
 All notable changes to this engineering guide are documented here.
 
+## 2026-12-21
+
+- Restore Dataset distribution paths with a byte-identical compatibility directory and a regression test.
+- Add a sourced current table, project worksheets and calculation examples. The December 19 measurement snapshot is unchanged.
+
 ## 0.3.0 - 2026-12-19
 
 ### Added

@@ -1,0 +1,4 @@
+trial_id,date,truck_id,lamp_model,mode,position,floor_surface,load_state,mount_height_m,depression_from_horizontal_deg,reference_edge,signed_lamp_offset_m,predicted_axis_from_lamp_m,observed_near_from_edge_m,observed_center_from_edge_m,observed_far_from_edge_m,line_length_m,ambient_lx,lamp_on_lx,meter_id,observer_position,obstruction_or_glare,photo_ref,agreed_criterion,outcome,reviewer
+T1,,,,,,,,,,,,,,,,,,,,,,,,Pending,
+T2,,,,,,,,,,,,,,,,,,,,,,,,Pending,
+T3,,,,,,,,,,,,,,,,,,,,,,,,Pending,

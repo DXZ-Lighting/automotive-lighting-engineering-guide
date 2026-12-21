@@ -2,6 +2,10 @@
 
 This directory contains redacted indexes, formula examples, a structured excerpt of selected values already published in two [DXZ public reports](public-report-excerpts-2026-12-18/README.md), and the [DXZ public light measurement database](public-light-measurements-2026-12-19/README.md). It does not contain confidential customer drawings, signed certificates, unapproved product measurements, raw customer-specific test files or complete laboratory reports.
 
+[Published current](published-current.csv) includes 31 rows with current from the December snapshot and one additional 20C01 bench row. See [conditions and instructions](../examples/field-worksheets.md).
+
+Use public-light-measurements-2026-12-19 as the source directory. The identical dxz-public-light-measurements-2026-12-19 path preserves published Dataset distribution URLs and the schema identifier. Both paths represent one snapshot. Count the records once and update both paths together.
+
 ## Files
 
 - `test-record-index.csv`: model-level index of internal laboratory record families, not published measurements.

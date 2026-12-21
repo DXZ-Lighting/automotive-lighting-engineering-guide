@@ -1,0 +1,4 @@
+zone,task,candidate_or_input,flux_lm,power_w,voltage_v,length_m,width_m,target_lx,utilisation_factor,estimated_count,total_w,total_a,installed_count,measured_min_lx,measured_avg_lx,obstruction_or_glare,evidence_ref
+Boom,Bucket and trench,H-37F-16,1317,19.8,13.2,,,,,,,,,,,,BLOG-01
+Cab front,Loading face,H-F-128,2398,28.5,13.2,,,,,,,,,,,,BLOG-05
+Rear,Counterweight clearance,,,,,,,,,,,,,,,,

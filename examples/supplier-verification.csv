@@ -1,0 +1,10 @@
+review_id,supplier_site,scope,evidence_requested,document_id_revision,issuer_or_owner,validity_checked,reviewer,review_date,status,gap,follow_up_owner,due_date,closure_evidence
+,,Supplier identity,Match legal entity and manufacturing address to the quotation and site record,,,,,,Pending,,,,
+,,Product identity,Match sample ID and optical mode to drawing revision and bill of materials,,,,,,Pending,,,,
+,,Design control,Identify approved component list and who signs substitutions,,,,,,Pending,,,,
+,,Test traceability,"Trace report number to sample ID, method, instrument and calibration date",,,,,,Pending,,,,
+,,Claims,"Verify issuer, scope, date and exact product variant for each required claim",,,,,,Pending,,,,
+,,Production control,"Review inspection plan, sampling rule and treatment of failed lots",,,,,,Pending,,,,
+,,Traceability,Trace one serial or lot back to component lots and final inspection,,,,,,Pending,,,,
+,,Change control,"Agree notice period, requalification triggers and approval owner",,,,,,Pending,,,,
+,,Corrective action,Review a closed deviation with root cause and effectiveness evidence,,,,,,Pending,,,,
