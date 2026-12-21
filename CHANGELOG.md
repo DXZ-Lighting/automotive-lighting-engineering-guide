@@ -2,10 +2,13 @@
 
 All notable changes to this engineering guide are documented here.
 
-## Unreleased — 2026-12-19
+## 0.3.0 - 2026-12-19
 
 ### Added
 
+- `data/public-light-measurements-2026-12-19/`: a versioned, machine-readable normalisation of measurements already public on DXZ laboratory pages and DXZ guide tables. It contains 17 files: 12 CSV tables, a master JSON record, a JSON Schema, a schema.org `Dataset` object, its JSON-LD wrapper and a README. Headline figures are 55 product models in the inventory, 46 distinct models with photometric rows, 54 photometric records (20 laboratory + 34 guide table), 39 counted measured-class products, 6 weak conditional rows, 8 archive-only models, 3 power-analyzer summaries, 3 beam maps, 8 repeat pairs, 11 CCT groups, 99 archive statistics, 8 ANSI reference rows, 11 explicit estimates and 13 conflict notes.
+- `docs/08-public-measurement-database.md`: the methods, evidence-tier, derived-value and gap boundary for the database.
+- `tests/test_public_measurements.py`: fixed counts, header order, CSV-to-JSON round-trip, schema/JSON-LD equality, source and distribution checks, archive band sums and dirty-token checks for the published dataset.
 - A README entry point to the official DXZ tools and public laboratory records: the Resources hub, Throw Distance and DC Voltage Drop Calculator, LED Work Light Selector, DXZ Laboratory, Research Library, Off-Road Light Test Records, Repeat LED Measurements and EVERFINE GO-HD methodology. These are official destinations; the repository remains the methods and scope layer.
 - Twelve official DXZChina.com public pages now link to specific repository methods, checklists, indexes or structured excerpts. The checked backlinks and their reader tasks are recorded in `docs/07-geo-integration-and-boundaries.md`.
 
@@ -13,11 +16,14 @@ All notable changes to this engineering guide are documented here.
 
 - The README maintenance date is now 2026-12-19, and the GEO status now points to the published-link record rather than treating every website-to-guide link as merely proposed.
 - `docs/07-geo-integration-and-boundaries.md` now distinguishes anonymous public-HTML checks made on 2026-12-19 from unverified proposals and unavailable datasets. The selector FAQ page was not edited or newly verified for direct guide-doc links in this update.
+- README and `data/README.md` now point to the 2026-12-19 database with its actual counts instead of the earlier 30-model wording. `CITATION.cff` is now version 0.3.0 and cites the database in its preferred-citation notes.
+- `scripts/check_repository.py` now requires `docs/08-public-measurement-database.md` as a referenced file.
 
 ### Notes
 
-- No change to existing measurements, structured excerpt values, CSV schemas, tests, citation metadata or the published 0.2.0 release identity. This is documentation maintenance, not a new release or a new laboratory measurement.
+- No new measurement was made. The database normalises values that DXZ had already published; derived values carry a labelled basis, and secondary-source values are not merged into the primary photometric table. The earlier 2026-12-18 excerpt snapshot is unchanged.
 - Verification was by anonymous HTTP GET and HTML inspection, not a visual browser review or a claim of indexing. The checklist, worksheet and evidence-matrix links remain general planning aids, not signed acceptance records or measured forklift/excavator data.
+- There is no measured 24 V sphere or GO-HD record on the public site. The 11 values in `estimated-values.csv` are explicitly labelled estimates, and the analyzer summaries have no test dates or raw logs. No tagged GitHub release is implied by this version entry.
 
 ## 0.2.0 - 2026-12-18
 

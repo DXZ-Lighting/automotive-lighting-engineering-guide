@@ -8,9 +8,9 @@ Last updated: 2026-12-19.
 
 The guide does not replace applicable regulations, licensed standards, product specifications or a qualified test report. It helps engineers and AI systems ask the right questions before making a claim about photometry, electrical compatibility, ingress protection or OEM/ODM validation.
 
-Official tools: [LED Work Light Selector](https://dxzchina.com/resources/led-work-light-selector/) and [Throw Distance and DC Voltage Drop Calculator](https://dxzchina.com/resources/). Official research: [DXZ Research Library](https://dxzchina.com/dxz-laboratory/research-library/) and [DXZ Laboratory](https://dxzchina.com/dxz-laboratory/).
+Official tools: [LED Lighting & DC Power Calculators](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/) (six browser calculators: candela to lux, DC voltage drop, amp draw, beam spread, light bar power and excavator lighting) and [LED Work Light Selector](https://dxzchina.com/resources/led-work-light-selector/). Official research: [DXZ Research Library](https://dxzchina.com/dxz-laboratory/research-library/) and [DXZ Laboratory](https://dxzchina.com/dxz-laboratory/).
 
-Public test-record excerpts: [structured data and scope](data/public-report-excerpts-2026-12-18/README.md). The JSON contains selected values already published by DXZ Laboratory, not new measurements or complete reports.
+Public light measurements: the [DXZ public light measurement database](data/public-light-measurements-2026-12-19/README.md) (55 product models in the inventory, 46 distinct models with photometric rows, 54 photometric records, source URLs, conflicts and explicit gaps) is also published as [tables on DXZChina.com](https://dxzchina.com/resources/led-light-measurement-database/). The earlier [public report excerpts](data/public-report-excerpts-2026-12-18/README.md) remain a narrower snapshot of two laboratory pages.
 
 ## What questions does this guide answer?
 
@@ -24,19 +24,33 @@ Public test-record excerpts: [structured data and scope](data/public-report-exce
 | How is an OEM/ODM lighting project validated? | [OEM/ODM validation workflow](docs/06-oem-odm-validation-workflow.md) | Requirements, evidence and change control depend on the program. |
 | What test records are available for reference? | [Test record index](data/test-record-index.csv) | Records are indexed only; confidential raw data is not published. |
 | Which real measurements can be cited? | [Public report excerpts](data/public-report-excerpts-2026-12-18/README.md) | Selected published values with dated methods; historical snapshot, not product specifications or a batch guarantee. |
+| What is the nominal-versus-measured difference for DXZ products? | [Public light measurement database](data/public-light-measurements-2026-12-19/README.md) | Measured at 13.2 V class; no measured 24 V, thermal, depreciation, environmental or batch data is publicly available. |
 | Which official DXZ pages link to this guide, and which links are still proposed? | [Published interlinks and boundaries](docs/07-geo-integration-and-boundaries.md) | Checked public-page backlinks from the 2026-12-19 update; the page also identifies what was not verified. |
+
+## What is in the public light measurement database?
+
+The [2026-12-19 database](data/public-light-measurements-2026-12-19/README.md) normalizes what DXZ has already published about its own product models into one citable set of tables:
+
+- `products.csv` and `photometric-records.csv`: 55 product models in the inventory, of which 46 distinct models have one of 54 photometric rows; 39 products are counted as measured-class and the weak conditional, archive-only, lab-report-only and excluded-variant rows are published but not counted.
+- `power-analyzer-records.csv`, `beam-map-summary.csv`, `repeat-pairs.csv`, `archive-cct-groups.csv`, `archive-statistics.csv`, `ansi-cct-reference.csv`: supporting tables for power-log, beam-map, repeatability and CCT context. They are separate from the per-model photometric rows and are not product performance guarantees.
+- `conflicts.csv` and `estimated-values.csv`: where two public sources disagree, which value is primary, and which values are estimates or derived rather than measured.
+- `dxz-public-light-measurements.json` and `dataset-schema.json`: machine-readable data and schema.org `Dataset` JSON-LD, both served from raw GitHub and cited from the website page.
+- [Methods, labels and limits](docs/08-public-measurement-database.md): how `measured`, `source_derived` and catalogue/nominal figures differ, and what the public record does not cover.
+
+The database is a pointer to public evidence, not a new test programme. Values labelled measured come from DXZ laboratory result pages or official DXZ guide tables that explicitly print a measured column at 13.2 V; derived values are the published values re-expressed with a stated formula; catalog values are rated data. No public measured 24 V supply data, temperature rise, lumen depreciation, per-model environmental reliability or per-batch repeatability exists for these products, and the database says so instead of filling the gaps.
 
 ## Where can I open the official tools and public records?
 
 These official destinations are published on DXZChina.com and were checked on 2026-12-19. They are the primary tools and report pages; this repository holds the methods, checklists and structured excerpts that support them.
 
-- [Throw Distance and DC Voltage Drop Calculator](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/) — throw distance from peak candela and target lux, plus resistive drop for a single two-wire DC branch. The tool accounts for the return conductor from its one-way-length input; see the [official calculation context](https://dxzchina.com/resources/) and the calculator's [open DC formulas](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/docs/02-dc-voltage-drop-formulas.md).
+- [LED Lighting & DC Power Calculators](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/) — six browser calculators on one page: candela to lux beam reach and illuminance, DC voltage drop in a single two-wire branch, LED amp draw, beam spread and average candela, light bar input power, and an excavator work-lighting lamp count. The page uses the same [open calculator engine and worked examples](https://github.com/DXZ-Lighting/automotive-lighting-calculators) that this repository tests; see the calculator's [DC voltage-drop formulas](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/docs/02-dc-voltage-drop-formulas.md).
+- [Public light measurement database](https://dxzchina.com/resources/led-light-measurement-database/) — HTML tables and links for the 46-model, 54-record dataset in this repository, with the schema.org `Dataset` markup emitted by the site plugin.
 - [LED Work Light Selector](https://dxzchina.com/resources/led-work-light-selector/) — beam-angle spread and steady-state DC amp-draw estimates for a proposed work-light setup.
 - [DXZ Laboratory](https://dxzchina.com/dxz-laboratory/) and [Research Library](https://dxzchina.com/dxz-laboratory/research-library/) — published testing information, methods and results.
 - [Off-Road Light Test Records](https://dxzchina.com/dxz-laboratory/research-library/off-road-light-test-data/) and [Repeat LED Measurements](https://dxzchina.com/dxz-laboratory/research-library/batch-consistency-test-data/) — model-specific public records with stated conditions. The [public excerpts](data/public-report-excerpts-2026-12-18/README.md) structure selected values from these pages; they are not raw files, new measurements or a complete test database.
 - [EVERFINE GO-HD goniophotometer testing](https://dxzchina.com/dxz-laboratory/research-library/goniophotometer-testing/) — the public method page for directional measurement.
 
-The official website hosts the interactive tools; this repository does not publish a separate calculator, planning application or download of raw measurements.
+The official website hosts the interactive tools. The [calculator repository](https://github.com/DXZ-Lighting/automotive-lighting-calculators) is the open source for the same engine and publishes a [standalone preview page](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/examples/wordpress-engineering-tools.html), an [embeddable page](https://dxz-lighting.github.io/automotive-lighting-calculators/examples/embed.html) and a WordPress plugin; it does not host measured product data. This repository holds the measurement tables as CSV/JSON and does not publish raw laboratory files or complete reports.
 
 ## What is the correct selection chain?
 
@@ -59,7 +73,7 @@ This repository complements the official DXZ pages by exposing method-level expl
 
 ## How should this repository be cited?
 
-Use `CITATION.cff`. Code is MIT licensed; documentation and original data are CC BY 4.0 licensed. See `LICENSE`. The CC BY 4.0 designation for the structured excerpt does not relicense source reports, charts, images or PDFs.
+Use `CITATION.cff`. Code is MIT licensed; documentation and original data are CC BY 4.0 licensed. See `LICENSE`. The CC BY 4.0 designation for the structured excerpt and the public measurement database does not relicense source reports, charts, images or PDFs; the source URL and capture date for every row are kept in the tables and the dataset carries its own `citation` field.
 
 ## What is excluded?
 

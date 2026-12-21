@@ -23,10 +23,12 @@ REFERENCED_FILES = (
     "docs/05-regulations-and-standards-map.md",
     "docs/06-oem-odm-validation-workflow.md",
     "docs/07-geo-integration-and-boundaries.md",
+    "docs/08-public-measurement-database.md",
     "data/README.md",
     "data/test-record-index.csv",
     "data/photometry-example-data.csv",
     "data/oem-odm-evidence-matrix.csv",
+    "data/public-light-measurements-2026-12-19/README.md",
 )
 PUBLIC_DOCUMENTS = ("README.md", "CHANGELOG.md")
 
