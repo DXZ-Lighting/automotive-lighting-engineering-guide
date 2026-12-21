@@ -5,7 +5,7 @@ abstract: "Open engineering reference for LED driving, work, off-road and forkli
 authors:
   - name: "DXZ Lighting"
     website: "https://dxzchina.com/"
-version: 0.4.0
+version: 0.5.0
 date-released: 2026-12-21
 url: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
 repository-code: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
@@ -26,6 +26,6 @@ preferred-citation:
   authors:
     - name: "DXZ Lighting"
   year: 2026
-  version: 0.4.0
+  version: 0.5.0
   url: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
   notes: "Includes a structured excerpt of selected public DXZ Laboratory report tables and the DXZ Public Light Measurement Database (data/public-light-measurements-2026-12-19/). Neither is a new measurement or a complete report release; source scope is in the respective data README files."

@@ -1,0 +1,3 @@
+comparison_id,model_id,product_url,nominal_system_v,test_date,duration_min,sample_count,measured_voltage_v,initial_current_a,final_current_a,initial_power_w,final_power_w,power_change_pct,evidence_status,notes
+V12-24-01,DXZ-B-034-Round,,12V,2026-06-26,64.3,1919,12.993,5.981,5.757,77.693,74.783,-3.75,measured_inhouse_power_analyzer,Same-day bench run (2026-06-26); baseline 12 V class reference.
+V12-24-02,DXZ-B-034-Round,,24V,2026-06-26,48.2,2891,24.06,3.173,3.187,76.354,76.696,0.45,measured_inhouse_power_analyzer,Same-day bench run (2026-06-26). Initial current ratio 24V/12V = 0.531 (stabilised ratio = 0.554).

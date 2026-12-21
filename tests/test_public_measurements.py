@@ -20,6 +20,10 @@ PUBLISHED_CURRENT_URL = (
     "https://raw.githubusercontent.com/DXZ-Lighting/"
     "automotive-lighting-engineering-guide/main/data/published-current.csv"
 )
+V11_BASE = (
+    "https://raw.githubusercontent.com/DXZ-Lighting/"
+    "automotive-lighting-engineering-guide/main/data/lab-reliability-and-thermal-2026-12-21/"
+)
 DB_PAGE_URL = "https://dxzchina.com/resources/led-light-measurement-database/"
 
 HEADERS = {
@@ -210,10 +214,13 @@ class PublicMeasurementTests(unittest.TestCase):
         self.assertEqual(self.schema["url"], DB_PAGE_URL)
         self.assertEqual(self.schema["license"], "https://creativecommons.org/licenses/by/4.0/")
         self.assertTrue(self.schema["isAccessibleForFree"])
-        self.assertEqual(len(self.schema["distribution"]), 17)
+        self.assertEqual(len(self.schema["distribution"]), 22)
         for item in self.schema["distribution"]:
             url = item["contentUrl"]
-            self.assertTrue(url.startswith(RAW_BASE) or url == PUBLISHED_CURRENT_URL, url)
+            self.assertTrue(
+                url.startswith(RAW_BASE) or url == PUBLISHED_CURRENT_URL or url.startswith(V11_BASE),
+                url,
+            )
             self.assertNotIn("?", url)
         mirror_schema = ROOT / "data" / "dxz-public-light-measurements-2026-12-19" / "dataset-schema.json"
         self.assertEqual((DATA_DIR / "dataset-schema.json").read_bytes(), mirror_schema.read_bytes())

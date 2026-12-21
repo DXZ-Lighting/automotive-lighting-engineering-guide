@@ -11,13 +11,15 @@ SNAP = DATA / "public-light-measurements-2026-12-19"
 class PublicDownloads(unittest.TestCase):
     def test_distribution_files(self):
         schema = json.loads((SNAP / "dataset-schema.json").read_text(encoding="utf8"))
-        self.assertEqual(len(schema["distribution"]), 17)
+        self.assertEqual(len(schema["distribution"]), 22)
         for entry in schema["distribution"]:
             path = entry["contentUrl"].split("/main/")[1]
             target = ROOT / path
             self.assertTrue(target.is_file(), path)
             if path == "data/published-current.csv":
                 self.assertEqual(target.read_bytes(), (DATA / "published-current.csv").read_bytes())
+            elif path.startswith("data/lab-reliability-and-thermal-2026-12-21/"):
+                self.assertGreater(target.stat().st_size, 100, path)
             else:
                 self.assertEqual(target.read_bytes(), (SNAP / Path(path).name).read_bytes())
         mirror = DATA / ("dxz-" + SNAP.name)

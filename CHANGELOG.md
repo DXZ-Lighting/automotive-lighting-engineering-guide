@@ -4,6 +4,9 @@ All notable changes to this engineering guide are documented here.
 
 ## 2026-12-21
 
+- **v1.1.0 genuine laboratory addendum** (`data/lab-reliability-and-thermal-2026-12-21/`): extracted from 10 genuine, signed DXZ laboratory report folders (2026-06-26 to 2026-09-14) with 14 EVERFINE integrating-sphere PDFs, 14 EVERFINE GO-HD PDFs, 14 continuous DC power-analyzer PDFs and 124 signed reliability `.xls` reports (staff names redacted; CAD drawings excluded). Adds 11 new Tier-A models (+3 cross-verified with v1.0.0), 15 thermal/power rows, a measured 12 V vs 24 V comparison (`DXZ-B-034-Round`), and 175 environmental/aging/ingress qualification rows.
+- Bumped `dataset-schema.json` and `dxz-public-light-measurements-jsonld.json` to **version 1.1.0** with **22 distributions** across both snapshot directories.
+- Added `tests/test_lab_reliability_v11.py` and updated `tests/test_public_measurements.py` / `tests/test_public_downloads.py`.
 - Canonicalise `dataset-schema.json` and `dxz-public-light-measurements-jsonld.json` across both snapshot directories to the 17-distribution schema (16 files under `data/public-light-measurements-2026-12-19/` plus `data/published-current.csv`), matching the live database page and WordPress plugin.
 - Add `photometric-records-lab.csv` (20 rows), `photometric-records-blog.csv` (34 rows) and the `../published-current.csv` companion link to the dataset `README.md`.
 - Update `tests/test_public_measurements.py` and `tests/test_public_downloads.py` to assert 17 distributions and byte-identical mirrors.
