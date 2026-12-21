@@ -7,7 +7,9 @@
   "prepared_on": "2026-12-19",
   "homepage": "https://dxzchina.com/resources/led-light-measurement-database/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "citation": "DXZ Lighting (2026). DXZ Public Light Measurement Database, version 1.0.0. https://dxzchina.com/resources/led-light-measurement-database/",
+  "citation": "DXZ Lighting (2026). DXZ Open Photometric Lab: Automotive LED Light Measurement & Reliability Dataset (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25481663 (concept DOI: https://doi.org/10.5281/zenodo.25481662)",
+  "doi": "10.5281/zenodo.25481663",
+  "concept_doi": "10.5281/zenodo.25481662",
   "provenance": {
     "snapshot_date": "2026-12-19",
     "method": "Public DXZ laboratory pages and guide tables were read anonymously on 2026-12-19, normalised into fixed headers, and cross-checked against the store product page snapshot. Values were not re-measured.",

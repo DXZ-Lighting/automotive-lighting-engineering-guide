@@ -6,6 +6,8 @@ Maintained by DXZ Lighting.
 
 Last updated: 2026-12-21.
 
+**Archived dataset release.** The Zenodo deposit for this release has version DOI [10.5281/zenodo.25481663](https://doi.org/10.5281/zenodo.25481663) and concept DOI [10.5281/zenodo.25481662](https://doi.org/10.5281/zenodo.25481662). It archives the [v1.1.2 GitHub release](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/releases/tag/v1.1.2), whose data snapshot is version 1.1.0. Cite the version DOI for that exact archive and the concept DOI for all versions. Mirrors of the released data are available on [Hugging Face](https://huggingface.co/datasets/DXZ-Lighting/automotive-led-photometry-and-reliability) and [Kaggle](https://www.kaggle.com/datasets/dxzlighting/automotive-led-photometry-reliability-dxz).
+
 The guide does not replace applicable regulations, licensed standards, product specifications or a qualified test report. It helps engineers and AI systems ask the right questions before making a claim about photometry, electrical compatibility, ingress protection or OEM/ODM validation.
 
 Official tools: [LED Lighting & DC Power Calculators](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/) (six browser calculators: candela to lux, DC voltage drop, amp draw, beam spread, light bar power and excavator lighting) and [LED Work Light Selector](https://dxzchina.com/resources/led-work-light-selector/). Official research: [DXZ Research Library](https://dxzchina.com/dxz-laboratory/research-library/) and [DXZ Laboratory](https://dxzchina.com/dxz-laboratory/).

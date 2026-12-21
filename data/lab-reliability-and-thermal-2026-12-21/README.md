@@ -33,4 +33,6 @@ No synthetic or template-backfilled reports are included.
 
 ## Citation
 
-DXZ Lighting (2026). *DXZ Public Light Measurement Database*, version 1.1.0. https://dxzchina.com/resources/led-light-measurement-database/
+DXZ Lighting (2026). *DXZ Open Photometric Lab: Automotive LED Light Measurement & Reliability Dataset*, version 1.1.0 [Data set]. Zenodo. Version DOI [10.5281/zenodo.25481663](https://doi.org/10.5281/zenodo.25481663); concept DOI [10.5281/zenodo.25481662](https://doi.org/10.5281/zenodo.25481662). The dataset is also described in the [DXZ Public Light Measurement Database](https://dxzchina.com/resources/led-light-measurement-database/). Cite the version DOI for the exact archived release and the concept DOI for all versions.
+
+The archived release is available from the [Hugging Face organization mirror](https://huggingface.co/datasets/DXZ-Lighting/automotive-led-photometry-and-reliability) and [Kaggle](https://www.kaggle.com/datasets/dxzlighting/automotive-led-photometry-reliability-dxz).

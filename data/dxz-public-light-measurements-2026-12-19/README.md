@@ -91,7 +91,9 @@ inconsistency is reproduced with a note rather than adjusted.
 The normalised compilation is licensed CC BY 4.0. The licence covers the arrangement and
 normalisation only; the underlying reports and product pages remain DXZ Lighting material.
 
-DXZ Lighting (2026). *DXZ Public Light Measurement Database*, version 1.0.0. https://dxzchina.com/resources/led-light-measurement-database/
+DXZ Lighting (2026). *DXZ Public Light Measurement Database*, version 1.0.0. https://dxzchina.com/resources/led-light-measurement-database/. This snapshot is included in the archived v1.1.0 dataset release.
+
+The archived release is deposited on Zenodo as *DXZ Open Photometric Lab: Automotive LED Light Measurement & Reliability Dataset*, version 1.1.0: version DOI [10.5281/zenodo.25481663](https://doi.org/10.5281/zenodo.25481663), concept DOI [10.5281/zenodo.25481662](https://doi.org/10.5281/zenodo.25481662). Cite the version DOI for that exact archive and the concept DOI for all versions. The same released data are available from [Hugging Face](https://huggingface.co/datasets/DXZ-Lighting/automotive-led-photometry-and-reliability) and [Kaggle](https://www.kaggle.com/datasets/dxzlighting/automotive-led-photometry-reliability-dxz).
 
 ## Quick start
 
@@ -109,4 +111,7 @@ print(master['counts'])
 
 - Database page: https://dxzchina.com/resources/led-light-measurement-database/
 - Source repository: https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide
+- Archived release (version DOI): https://doi.org/10.5281/zenodo.25481663
+- Hugging Face mirror: https://huggingface.co/datasets/DXZ-Lighting/automotive-led-photometry-and-reliability
+- Kaggle mirror: https://www.kaggle.com/datasets/dxzlighting/automotive-led-photometry-reliability-dxz
 - Licence: https://creativecommons.org/licenses/by/4.0/

@@ -9,6 +9,11 @@ version: 0.5.0
 date-released: 2026-12-21
 url: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
 repository-code: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
+doi: "10.5281/zenodo.25481663"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25481662"
+    description: "Zenodo concept DOI for all versions of the archived dataset release."
 license: MIT
 keywords:
   - automotive lighting
@@ -28,4 +33,5 @@ preferred-citation:
   year: 2026
   version: 0.5.0
   url: "https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide"
+  doi: "10.5281/zenodo.25481663"
   notes: "Includes a structured excerpt of selected public DXZ Laboratory report tables and the DXZ Public Light Measurement Database (data/public-light-measurements-2026-12-19/). Neither is a new measurement or a complete report release; source scope is in the respective data README files."

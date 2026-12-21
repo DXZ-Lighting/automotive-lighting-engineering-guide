@@ -4,6 +4,7 @@ All notable changes to this engineering guide are documented here.
 
 ## 2026-12-21
 
+- Recorded the final Zenodo archive identifiers in the citation metadata, guide README, dataset READMEs and Dataset JSON-LD. The published version DOI is `10.5281/zenodo.25481663` (archived GitHub release v1.1.2, data version 1.1.0); the concept DOI is `10.5281/zenodo.25481662`. Added the Hugging Face organization mirror and Kaggle dataset as public locations for the released data. This is a metadata and documentation backfill; the measurement CSVs and data version 1.1.0 are unchanged.
 - **v1.1.0 genuine laboratory addendum** (`data/lab-reliability-and-thermal-2026-12-21/`): extracted from 10 genuine, signed DXZ laboratory report folders (2026-06-26 to 2026-09-14) with 14 EVERFINE integrating-sphere PDFs, 14 EVERFINE GO-HD PDFs, 14 continuous DC power-analyzer PDFs and 124 signed reliability `.xls` reports (staff names redacted; CAD drawings excluded). Adds 11 new Tier-A models (+3 cross-verified with v1.0.0), 15 thermal/power rows, a measured 12 V vs 24 V comparison (`DXZ-B-034-Round`), and 175 environmental/aging/ingress qualification rows.
 - Bumped `dataset-schema.json` and `dxz-public-light-measurements-jsonld.json` to **version 1.1.0** with **22 distributions** across both snapshot directories.
 - Added `tests/test_lab_reliability_v11.py` and updated `tests/test_public_measurements.py` / `tests/test_public_downloads.py`.
