@@ -2,6 +2,10 @@
 
 All notable changes to this engineering guide are documented here.
 
+## 2026-12-24
+
+- Updated `dataset-schema.json` and `dxz-public-light-measurements-jsonld.json` so `identifier` uses the permanent Zenodo **concept DOI** (`https://doi.org/10.5281/zenodo.25481662`), added `Organization` `@id` linkage (`https://dxzchina.com/#organization`), expanded v1.1.0 keywords, and synced `CITATION.cff` (`version: 1.1.0`, concept DOI in `preferred-citation`) and `.zenodo.json` (`related_identifiers` for Hugging Face and Kaggle). Metadata only; no measurement CSVs changed and no new release/tag was created.
+
 ## 2026-12-21
 
 - Recorded the final Zenodo archive identifiers in the citation metadata, guide README, dataset READMEs and Dataset JSON-LD. The published version DOI is `10.5281/zenodo.25481663` (archived GitHub release v1.1.2, data version 1.1.0); the concept DOI is `10.5281/zenodo.25481662`. Added the Hugging Face organization mirror and Kaggle dataset as public locations for the released data. This is a metadata and documentation backfill; the measurement CSVs and data version 1.1.0 are unchanged.

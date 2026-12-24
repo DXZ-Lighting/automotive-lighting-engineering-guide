@@ -34,6 +34,14 @@
     {
       "identifier": "https://github.com/DXZ-Lighting/automotive-lighting-calculators",
       "relation": "isReferencedBy"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/DXZ-Lighting/automotive-led-photometry-and-reliability",
+      "relation": "isIdenticalTo"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/dxzlighting/automotive-led-photometry-reliability-dxz",
+      "relation": "isIdenticalTo"
     }
   ]
 }
